@@ -1,0 +1,2 @@
+conditionOrder,expDuration,faceSize,frameRate,nCols,nGenerations,nRows,scrnWidthCm,viewDistCm,winRect,testOrder
+3,1369.691559378,6,0,4,6,3,60,60,"[0, 0, 2560, 1440]","[8, 4, 3, 2, 1, 13, 9, 5, 6, 11, 10, 12, 7]"
